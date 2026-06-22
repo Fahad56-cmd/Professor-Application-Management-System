@@ -1,0 +1,2459 @@
+{
+  "tables": {
+    "ix_admin_admin_id": {
+      "sql": "CREATE INDEX ix_admin_admin_id ON admin (admin_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_application_application_id": {
+      "sql": "CREATE INDEX ix_application_application_id ON application (application_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_application_opportunity_id": {
+      "sql": "CREATE INDEX ix_application_opportunity_id ON application (opportunity_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_application_student_id": {
+      "sql": "CREATE INDEX ix_application_student_id ON application (student_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_assessment_assessment_id": {
+      "sql": "CREATE INDEX ix_assessment_assessment_id ON assessment (assessment_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_assessment_opportunity_id": {
+      "sql": "CREATE INDEX ix_assessment_opportunity_id ON assessment (opportunity_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_assessment_professor_id": {
+      "sql": "CREATE INDEX ix_assessment_professor_id ON assessment (professor_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_audit_log_log_id": {
+      "sql": "CREATE INDEX ix_audit_log_log_id ON audit_log (log_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_document_document_id": {
+      "sql": "CREATE INDEX ix_document_document_id ON document (document_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_notification_notif_id": {
+      "sql": "CREATE INDEX ix_notification_notif_id ON notification (notif_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_opportunity_opportunity_id": {
+      "sql": "CREATE INDEX ix_opportunity_opportunity_id ON opportunity (opportunity_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_opportunity_professor_id": {
+      "sql": "CREATE INDEX ix_opportunity_professor_id ON opportunity (professor_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_proctoring_log_log_id": {
+      "sql": "CREATE INDEX ix_proctoring_log_log_id ON proctoring_log (log_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_professor_professor_id": {
+      "sql": "CREATE INDEX ix_professor_professor_id ON professor (professor_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_question_assessment_id": {
+      "sql": "CREATE INDEX ix_question_assessment_id ON question (assessment_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_question_question_id": {
+      "sql": "CREATE INDEX ix_question_question_id ON question (question_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_report_generated_by": {
+      "sql": "CREATE INDEX ix_report_generated_by ON report (generated_by)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_report_report_id": {
+      "sql": "CREATE INDEX ix_report_report_id ON report (report_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_score_history_history_id": {
+      "sql": "CREATE INDEX ix_score_history_history_id ON score_history (history_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_score_history_student_id": {
+      "sql": "CREATE INDEX ix_score_history_student_id ON score_history (student_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_student_student_id": {
+      "sql": "CREATE INDEX ix_student_student_id ON student (student_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_submission_assessment_id": {
+      "sql": "CREATE INDEX ix_submission_assessment_id ON submission (assessment_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_submission_student_id": {
+      "sql": "CREATE INDEX ix_submission_student_id ON submission (student_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_submission_submission_id": {
+      "sql": "CREATE INDEX ix_submission_submission_id ON submission (submission_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_super_admin_super_admin_id": {
+      "sql": "CREATE INDEX ix_super_admin_super_admin_id ON super_admin (super_admin_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_user_email": {
+      "sql": "CREATE UNIQUE INDEX ix_user_email ON user (email)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_user_user_id": {
+      "sql": "CREATE INDEX ix_user_user_id ON user (user_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_verification_verification_id": {
+      "sql": "CREATE INDEX ix_verification_verification_id ON verification (verification_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_weight_config_config_id": {
+      "sql": "CREATE INDEX ix_weight_config_config_id ON weight_config (config_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_weight_config_created_by": {
+      "sql": "CREATE INDEX ix_weight_config_created_by ON weight_config (created_by)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_weight_config_opportunity_id": {
+      "sql": "CREATE INDEX ix_weight_config_opportunity_id ON weight_config (opportunity_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "ix_zindex_score_score_id": {
+      "sql": "CREATE INDEX ix_zindex_score_score_id ON zindex_score (score_id)",
+      "columns": [],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "admin": {
+      "sql": "CREATE TABLE admin (\n\tadmin_id VARCHAR NOT NULL, \n\tadmin_level INTEGER NOT NULL, \n\tPRIMARY KEY (admin_id), \n\tFOREIGN KEY(admin_id) REFERENCES user (user_id)\n)",
+      "columns": [
+        [
+          0,
+          "admin_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "admin_level",
+          "INTEGER",
+          1,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "user",
+          "admin_id",
+          "user_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_admin_admin_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "sqlite_autoindex_admin_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "alembic_version": {
+      "sql": "CREATE TABLE alembic_version (\n\tversion_num VARCHAR(32) NOT NULL, \n\tCONSTRAINT alembic_version_pkc PRIMARY KEY (version_num)\n)",
+      "columns": [
+        [
+          0,
+          "version_num",
+          "VARCHAR(32)",
+          1,
+          null,
+          1
+        ]
+      ],
+      "foreign_keys": [],
+      "indexes": [
+        [
+          0,
+          "sqlite_autoindex_alembic_version_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "application": {
+      "sql": "CREATE TABLE application (\n\tapplication_id VARCHAR NOT NULL, \n\tstudent_id VARCHAR NOT NULL, \n\topportunity_id VARCHAR NOT NULL, \n\tmotivation_statement VARCHAR, \n\tstatus VARCHAR(19) NOT NULL, \n\tsubmitted_at DATETIME NOT NULL, \n\tupdated_at DATETIME NOT NULL, \n\tPRIMARY KEY (application_id), \n\tFOREIGN KEY(opportunity_id) REFERENCES opportunity (opportunity_id), \n\tFOREIGN KEY(student_id) REFERENCES student (student_id), \n\tCONSTRAINT uq_application_student_opportunity UNIQUE (student_id, opportunity_id)\n)",
+      "columns": [
+        [
+          0,
+          "application_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "student_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "opportunity_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          3,
+          "motivation_statement",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          4,
+          "status",
+          "VARCHAR(19)",
+          1,
+          null,
+          0
+        ],
+        [
+          5,
+          "submitted_at",
+          "DATETIME",
+          1,
+          null,
+          0
+        ],
+        [
+          6,
+          "updated_at",
+          "DATETIME",
+          1,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "student",
+          "student_id",
+          "student_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ],
+        [
+          1,
+          0,
+          "opportunity",
+          "opportunity_id",
+          "opportunity_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_application_student_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "ix_application_opportunity_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          2,
+          "ix_application_application_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          3,
+          "sqlite_autoindex_application_2",
+          1,
+          "u",
+          0
+        ],
+        [
+          4,
+          "sqlite_autoindex_application_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "assessment": {
+      "sql": "CREATE TABLE assessment (\n\tassessment_id VARCHAR NOT NULL, \n\tprofessor_id VARCHAR NOT NULL, \n\topportunity_id VARCHAR NOT NULL, \n\ttitle VARCHAR NOT NULL, \n\twindow_start DATETIME NOT NULL, \n\twindow_end DATETIME NOT NULL, \n\tproctored BOOLEAN NOT NULL, \n\trandomise_order BOOLEAN NOT NULL, \n\tstatus VARCHAR(11) NOT NULL, \n\ttab_switch_limit INTEGER, \n\tcreated_at DATETIME NOT NULL, \n\tPRIMARY KEY (assessment_id), \n\tFOREIGN KEY(opportunity_id) REFERENCES opportunity (opportunity_id), \n\tFOREIGN KEY(professor_id) REFERENCES professor (professor_id)\n)",
+      "columns": [
+        [
+          0,
+          "assessment_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "professor_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "opportunity_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          3,
+          "title",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          4,
+          "window_start",
+          "DATETIME",
+          1,
+          null,
+          0
+        ],
+        [
+          5,
+          "window_end",
+          "DATETIME",
+          1,
+          null,
+          0
+        ],
+        [
+          6,
+          "proctored",
+          "BOOLEAN",
+          1,
+          null,
+          0
+        ],
+        [
+          7,
+          "randomise_order",
+          "BOOLEAN",
+          1,
+          null,
+          0
+        ],
+        [
+          8,
+          "status",
+          "VARCHAR(11)",
+          1,
+          null,
+          0
+        ],
+        [
+          9,
+          "tab_switch_limit",
+          "INTEGER",
+          0,
+          null,
+          0
+        ],
+        [
+          10,
+          "created_at",
+          "DATETIME",
+          1,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "professor",
+          "professor_id",
+          "professor_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ],
+        [
+          1,
+          0,
+          "opportunity",
+          "opportunity_id",
+          "opportunity_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_assessment_professor_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "ix_assessment_opportunity_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          2,
+          "ix_assessment_assessment_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          3,
+          "sqlite_autoindex_assessment_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "audit_log": {
+      "sql": "CREATE TABLE audit_log (\n\tlog_id VARCHAR NOT NULL, \n\tactor_id VARCHAR NOT NULL, \n\tactor_role VARCHAR(11) NOT NULL, \n\taction VARCHAR NOT NULL, \n\ttarget_entity_id VARCHAR, \n\ttimestamp DATETIME NOT NULL, \n\tip_address VARCHAR, \n\tPRIMARY KEY (log_id), \n\tFOREIGN KEY(actor_id) REFERENCES user (user_id)\n)",
+      "columns": [
+        [
+          0,
+          "log_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "actor_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "actor_role",
+          "VARCHAR(11)",
+          1,
+          null,
+          0
+        ],
+        [
+          3,
+          "action",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          4,
+          "target_entity_id",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          5,
+          "timestamp",
+          "DATETIME",
+          1,
+          null,
+          0
+        ],
+        [
+          6,
+          "ip_address",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "user",
+          "actor_id",
+          "user_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_audit_log_log_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "sqlite_autoindex_audit_log_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "document": {
+      "sql": "CREATE TABLE document (\n\tdocument_id VARCHAR NOT NULL, \n\towner_id VARCHAR NOT NULL, \n\tapplication_id VARCHAR, \n\ttype VARCHAR(18) NOT NULL, \n\tfile_path VARCHAR NOT NULL, \n\tfile_size INTEGER NOT NULL, \n\tuploaded_at DATETIME NOT NULL, \n\tPRIMARY KEY (document_id), \n\tFOREIGN KEY(application_id) REFERENCES application (application_id), \n\tFOREIGN KEY(owner_id) REFERENCES user (user_id)\n)",
+      "columns": [
+        [
+          0,
+          "document_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "owner_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "application_id",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          3,
+          "type",
+          "VARCHAR(18)",
+          1,
+          null,
+          0
+        ],
+        [
+          4,
+          "file_path",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          5,
+          "file_size",
+          "INTEGER",
+          1,
+          null,
+          0
+        ],
+        [
+          6,
+          "uploaded_at",
+          "DATETIME",
+          1,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "user",
+          "owner_id",
+          "user_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ],
+        [
+          1,
+          0,
+          "application",
+          "application_id",
+          "application_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_document_document_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "sqlite_autoindex_document_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "notification": {
+      "sql": "CREATE TABLE notification (\n\tnotif_id VARCHAR NOT NULL, \n\trecipient_id VARCHAR NOT NULL, \n\tchannel VARCHAR(6) NOT NULL, \n\tsubject VARCHAR NOT NULL, \n\tbody VARCHAR NOT NULL, \n\tsent_at DATETIME NOT NULL, \n\tis_read BOOLEAN NOT NULL, \n\tPRIMARY KEY (notif_id), \n\tFOREIGN KEY(recipient_id) REFERENCES user (user_id)\n)",
+      "columns": [
+        [
+          0,
+          "notif_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "recipient_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "channel",
+          "VARCHAR(6)",
+          1,
+          null,
+          0
+        ],
+        [
+          3,
+          "subject",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          4,
+          "body",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          5,
+          "sent_at",
+          "DATETIME",
+          1,
+          null,
+          0
+        ],
+        [
+          6,
+          "is_read",
+          "BOOLEAN",
+          1,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "user",
+          "recipient_id",
+          "user_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_notification_notif_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "sqlite_autoindex_notification_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "opportunity": {
+      "sql": "CREATE TABLE opportunity (\n\topportunity_id VARCHAR NOT NULL, \n\tprofessor_id VARCHAR NOT NULL, \n\ttitle VARCHAR NOT NULL, \n\ttype VARCHAR(11) NOT NULL, \n\tdomain VARCHAR NOT NULL, \n\tdescription VARCHAR NOT NULL, \n\trequired_qualifications VARCHAR, \n\tmin_zindex_threshold FLOAT NOT NULL, \n\tnum_openings INTEGER NOT NULL, \n\tdeadline DATE NOT NULL, \n\tstatus VARCHAR(6) NOT NULL, \n\tpublished_at DATETIME, \n\tcreated_at DATETIME NOT NULL, \n\tPRIMARY KEY (opportunity_id), \n\tFOREIGN KEY(professor_id) REFERENCES professor (professor_id)\n)",
+      "columns": [
+        [
+          0,
+          "opportunity_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "professor_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "title",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          3,
+          "type",
+          "VARCHAR(11)",
+          1,
+          null,
+          0
+        ],
+        [
+          4,
+          "domain",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          5,
+          "description",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          6,
+          "required_qualifications",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          7,
+          "min_zindex_threshold",
+          "FLOAT",
+          1,
+          null,
+          0
+        ],
+        [
+          8,
+          "num_openings",
+          "INTEGER",
+          1,
+          null,
+          0
+        ],
+        [
+          9,
+          "deadline",
+          "DATE",
+          1,
+          null,
+          0
+        ],
+        [
+          10,
+          "status",
+          "VARCHAR(6)",
+          1,
+          null,
+          0
+        ],
+        [
+          11,
+          "published_at",
+          "DATETIME",
+          0,
+          null,
+          0
+        ],
+        [
+          12,
+          "created_at",
+          "DATETIME",
+          1,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "professor",
+          "professor_id",
+          "professor_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_opportunity_professor_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "ix_opportunity_opportunity_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          2,
+          "sqlite_autoindex_opportunity_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "proctoring_log": {
+      "sql": "CREATE TABLE proctoring_log (\n\tlog_id VARCHAR NOT NULL, \n\tsubmission_id VARCHAR NOT NULL, \n\tevent_type VARCHAR NOT NULL, \n\tseverity VARCHAR(8) NOT NULL, \n\ttimestamp DATETIME NOT NULL, \n\tevidence VARCHAR, \n\tPRIMARY KEY (log_id), \n\tFOREIGN KEY(submission_id) REFERENCES submission (submission_id)\n)",
+      "columns": [
+        [
+          0,
+          "log_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "submission_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "event_type",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          3,
+          "severity",
+          "VARCHAR(8)",
+          1,
+          null,
+          0
+        ],
+        [
+          4,
+          "timestamp",
+          "DATETIME",
+          1,
+          null,
+          0
+        ],
+        [
+          5,
+          "evidence",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "submission",
+          "submission_id",
+          "submission_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_proctoring_log_log_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "sqlite_autoindex_proctoring_log_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "professor": {
+      "sql": "CREATE TABLE professor (\n\tprofessor_id VARCHAR NOT NULL, \n\tinstitution VARCHAR, \n\tdepartment VARCHAR, \n\tdesignation VARCHAR, \n\tfaculty_id VARCHAR, \n\tis_verified BOOLEAN NOT NULL, \n\tPRIMARY KEY (professor_id), \n\tFOREIGN KEY(professor_id) REFERENCES user (user_id)\n)",
+      "columns": [
+        [
+          0,
+          "professor_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "institution",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          2,
+          "department",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          3,
+          "designation",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          4,
+          "faculty_id",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          5,
+          "is_verified",
+          "BOOLEAN",
+          1,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "user",
+          "professor_id",
+          "user_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_professor_professor_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "sqlite_autoindex_professor_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "question": {
+      "sql": "CREATE TABLE question (\n\tquestion_id VARCHAR NOT NULL, \n\tassessment_id VARCHAR NOT NULL, \n\ttext VARCHAR NOT NULL, \n\tmarks INTEGER NOT NULL, \n\t\"order\" INTEGER NOT NULL, \n\ttype VARCHAR NOT NULL, \n\toptions JSON, \n\tcorrect_index INTEGER, \n\tlanguage VARCHAR, \n\ttest_cases JSON, \n\tsolution_template VARCHAR, \n\tsample_answer VARCHAR, \n\tmax_words INTEGER, \n\tPRIMARY KEY (question_id), \n\tFOREIGN KEY(assessment_id) REFERENCES assessment (assessment_id)\n)",
+      "columns": [
+        [
+          0,
+          "question_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "assessment_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "text",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          3,
+          "marks",
+          "INTEGER",
+          1,
+          null,
+          0
+        ],
+        [
+          4,
+          "order",
+          "INTEGER",
+          1,
+          null,
+          0
+        ],
+        [
+          5,
+          "type",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          6,
+          "options",
+          "JSON",
+          0,
+          null,
+          0
+        ],
+        [
+          7,
+          "correct_index",
+          "INTEGER",
+          0,
+          null,
+          0
+        ],
+        [
+          8,
+          "language",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          9,
+          "test_cases",
+          "JSON",
+          0,
+          null,
+          0
+        ],
+        [
+          10,
+          "solution_template",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          11,
+          "sample_answer",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          12,
+          "max_words",
+          "INTEGER",
+          0,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "assessment",
+          "assessment_id",
+          "assessment_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_question_question_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "ix_question_assessment_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          2,
+          "sqlite_autoindex_question_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "report": {
+      "sql": "CREATE TABLE report (\n\treport_id VARCHAR NOT NULL, \n\tgenerated_by VARCHAR NOT NULL, \n\ttype VARCHAR(22) NOT NULL, \n\tdate_range_start DATETIME NOT NULL, \n\tdate_range_end DATETIME NOT NULL, \n\tcreated_at DATETIME NOT NULL, \n\tdata JSON, \n\tPRIMARY KEY (report_id), \n\tFOREIGN KEY(generated_by) REFERENCES user (user_id)\n)",
+      "columns": [
+        [
+          0,
+          "report_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "generated_by",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "type",
+          "VARCHAR(22)",
+          1,
+          null,
+          0
+        ],
+        [
+          3,
+          "date_range_start",
+          "DATETIME",
+          1,
+          null,
+          0
+        ],
+        [
+          4,
+          "date_range_end",
+          "DATETIME",
+          1,
+          null,
+          0
+        ],
+        [
+          5,
+          "created_at",
+          "DATETIME",
+          1,
+          null,
+          0
+        ],
+        [
+          6,
+          "data",
+          "JSON",
+          0,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "user",
+          "generated_by",
+          "user_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_report_report_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "ix_report_generated_by",
+          0,
+          "c",
+          0
+        ],
+        [
+          2,
+          "sqlite_autoindex_report_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "score_history": {
+      "sql": "CREATE TABLE score_history (\n\thistory_id VARCHAR NOT NULL, \n\tstudent_id VARCHAR NOT NULL, \n\tscore_snapshot FLOAT NOT NULL, \n\trecorded_at DATETIME NOT NULL, \n\tdimension_breakdown JSON, \n\tPRIMARY KEY (history_id), \n\tFOREIGN KEY(student_id) REFERENCES student (student_id)\n)",
+      "columns": [
+        [
+          0,
+          "history_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "student_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "score_snapshot",
+          "FLOAT",
+          1,
+          null,
+          0
+        ],
+        [
+          3,
+          "recorded_at",
+          "DATETIME",
+          1,
+          null,
+          0
+        ],
+        [
+          4,
+          "dimension_breakdown",
+          "JSON",
+          0,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "student",
+          "student_id",
+          "student_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_score_history_student_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "ix_score_history_history_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          2,
+          "sqlite_autoindex_score_history_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "student": {
+      "sql": "CREATE TABLE student (\n\tstudent_id VARCHAR NOT NULL, \n\tinstitution VARCHAR, \n\tdegree_program VARCHAR, \n\tsemester INTEGER, \n\tgpa FLOAT, \n\tprojects VARCHAR, \n\tpublications INTEGER, \n\tskills VARCHAR, \n\tcertifications VARCHAR, \n\tPRIMARY KEY (student_id), \n\tFOREIGN KEY(student_id) REFERENCES user (user_id)\n)",
+      "columns": [
+        [
+          0,
+          "student_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "institution",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          2,
+          "degree_program",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          3,
+          "semester",
+          "INTEGER",
+          0,
+          null,
+          0
+        ],
+        [
+          4,
+          "gpa",
+          "FLOAT",
+          0,
+          null,
+          0
+        ],
+        [
+          5,
+          "projects",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          6,
+          "publications",
+          "INTEGER",
+          0,
+          null,
+          0
+        ],
+        [
+          7,
+          "skills",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          8,
+          "certifications",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "user",
+          "student_id",
+          "user_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_student_student_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "sqlite_autoindex_student_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "submission": {
+      "sql": "CREATE TABLE submission (\n\tsubmission_id VARCHAR NOT NULL, \n\tstudent_id VARCHAR NOT NULL, \n\tassessment_id VARCHAR NOT NULL, \n\tresponses JSON, \n\tscore FLOAT, \n\tsubmitted_at DATETIME, \n\tauto_saved_at DATETIME, \n\tproctoring_flags INTEGER NOT NULL, \n\tPRIMARY KEY (submission_id), \n\tFOREIGN KEY(assessment_id) REFERENCES assessment (assessment_id), \n\tFOREIGN KEY(student_id) REFERENCES student (student_id)\n)",
+      "columns": [
+        [
+          0,
+          "submission_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "student_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "assessment_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          3,
+          "responses",
+          "JSON",
+          0,
+          null,
+          0
+        ],
+        [
+          4,
+          "score",
+          "FLOAT",
+          0,
+          null,
+          0
+        ],
+        [
+          5,
+          "submitted_at",
+          "DATETIME",
+          0,
+          null,
+          0
+        ],
+        [
+          6,
+          "auto_saved_at",
+          "DATETIME",
+          0,
+          null,
+          0
+        ],
+        [
+          7,
+          "proctoring_flags",
+          "INTEGER",
+          1,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "student",
+          "student_id",
+          "student_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ],
+        [
+          1,
+          0,
+          "assessment",
+          "assessment_id",
+          "assessment_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_submission_submission_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "ix_submission_student_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          2,
+          "ix_submission_assessment_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          3,
+          "sqlite_autoindex_submission_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "super_admin": {
+      "sql": "CREATE TABLE super_admin (\n\tsuper_admin_id VARCHAR NOT NULL, \n\tPRIMARY KEY (super_admin_id), \n\tFOREIGN KEY(super_admin_id) REFERENCES user (user_id)\n)",
+      "columns": [
+        [
+          0,
+          "super_admin_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "user",
+          "super_admin_id",
+          "user_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_super_admin_super_admin_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "sqlite_autoindex_super_admin_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "user": {
+      "sql": "CREATE TABLE user (\n\tname VARCHAR NOT NULL, \n\temail VARCHAR NOT NULL, \n\trole VARCHAR(11) NOT NULL, \n\tstatus VARCHAR(20) NOT NULL, \n\tcreated_at DATETIME NOT NULL, \n\tlast_login DATETIME, \n\tuser_id VARCHAR NOT NULL, \n\tpassword_hash VARCHAR NOT NULL, \n\tPRIMARY KEY (user_id)\n)",
+      "columns": [
+        [
+          0,
+          "name",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          1,
+          "email",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "role",
+          "VARCHAR(11)",
+          1,
+          null,
+          0
+        ],
+        [
+          3,
+          "status",
+          "VARCHAR(20)",
+          1,
+          null,
+          0
+        ],
+        [
+          4,
+          "created_at",
+          "DATETIME",
+          1,
+          null,
+          0
+        ],
+        [
+          5,
+          "last_login",
+          "DATETIME",
+          0,
+          null,
+          0
+        ],
+        [
+          6,
+          "user_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          7,
+          "password_hash",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [],
+      "indexes": [
+        [
+          0,
+          "ix_user_user_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "ix_user_email",
+          1,
+          "c",
+          0
+        ],
+        [
+          2,
+          "sqlite_autoindex_user_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "verification": {
+      "sql": "CREATE TABLE verification (\n\tverification_id VARCHAR NOT NULL, \n\tprofessor_id VARCHAR NOT NULL, \n\tadmin_id VARCHAR, \n\tstatus VARCHAR(18) NOT NULL, \n\tdecision VARCHAR, \n\treason VARCHAR, \n\tdecided_at DATETIME, \n\tPRIMARY KEY (verification_id), \n\tFOREIGN KEY(admin_id) REFERENCES admin (admin_id), \n\tFOREIGN KEY(professor_id) REFERENCES professor (professor_id)\n)",
+      "columns": [
+        [
+          0,
+          "verification_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "professor_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "admin_id",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          3,
+          "status",
+          "VARCHAR(18)",
+          1,
+          null,
+          0
+        ],
+        [
+          4,
+          "decision",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          5,
+          "reason",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          6,
+          "decided_at",
+          "DATETIME",
+          0,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "professor",
+          "professor_id",
+          "professor_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ],
+        [
+          1,
+          0,
+          "admin",
+          "admin_id",
+          "admin_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_verification_verification_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "sqlite_autoindex_verification_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "weight_config": {
+      "sql": "CREATE TABLE weight_config (\n\tconfig_id VARCHAR NOT NULL, \n\topportunity_id VARCHAR, \n\tgpa_w FLOAT NOT NULL, \n\tproject_w FLOAT NOT NULL, \n\tpublication_w FLOAT NOT NULL, \n\tassessment_w FLOAT NOT NULL, \n\textracurricular_w FLOAT NOT NULL, \n\tcreated_by VARCHAR NOT NULL, \n\tcreated_at DATETIME NOT NULL, \n\tPRIMARY KEY (config_id), \n\tFOREIGN KEY(created_by) REFERENCES user (user_id), \n\tFOREIGN KEY(opportunity_id) REFERENCES opportunity (opportunity_id)\n)",
+      "columns": [
+        [
+          0,
+          "config_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "opportunity_id",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ],
+        [
+          2,
+          "gpa_w",
+          "FLOAT",
+          1,
+          null,
+          0
+        ],
+        [
+          3,
+          "project_w",
+          "FLOAT",
+          1,
+          null,
+          0
+        ],
+        [
+          4,
+          "publication_w",
+          "FLOAT",
+          1,
+          null,
+          0
+        ],
+        [
+          5,
+          "assessment_w",
+          "FLOAT",
+          1,
+          null,
+          0
+        ],
+        [
+          6,
+          "extracurricular_w",
+          "FLOAT",
+          1,
+          null,
+          0
+        ],
+        [
+          7,
+          "created_by",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          8,
+          "created_at",
+          "DATETIME",
+          1,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "opportunity",
+          "opportunity_id",
+          "opportunity_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ],
+        [
+          1,
+          0,
+          "user",
+          "created_by",
+          "user_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_weight_config_opportunity_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "ix_weight_config_created_by",
+          0,
+          "c",
+          0
+        ],
+        [
+          2,
+          "ix_weight_config_config_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          3,
+          "sqlite_autoindex_weight_config_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    },
+    "zindex_score": {
+      "sql": "CREATE TABLE zindex_score (\n\tscore_id VARCHAR NOT NULL, \n\tstudent_id VARCHAR NOT NULL, \n\tcomposite_score FLOAT NOT NULL, \n\tgpa_weight FLOAT NOT NULL, \n\tproject_score FLOAT NOT NULL, \n\tpublication_score FLOAT NOT NULL, \n\tassessment_score FLOAT NOT NULL, \n\textracurricular_score FLOAT NOT NULL, \n\tcomputed_at DATETIME NOT NULL, \n\tnl_explanation VARCHAR, \n\tPRIMARY KEY (score_id), \n\tFOREIGN KEY(student_id) REFERENCES student (student_id)\n)",
+      "columns": [
+        [
+          0,
+          "score_id",
+          "VARCHAR",
+          1,
+          null,
+          1
+        ],
+        [
+          1,
+          "student_id",
+          "VARCHAR",
+          1,
+          null,
+          0
+        ],
+        [
+          2,
+          "composite_score",
+          "FLOAT",
+          1,
+          null,
+          0
+        ],
+        [
+          3,
+          "gpa_weight",
+          "FLOAT",
+          1,
+          null,
+          0
+        ],
+        [
+          4,
+          "project_score",
+          "FLOAT",
+          1,
+          null,
+          0
+        ],
+        [
+          5,
+          "publication_score",
+          "FLOAT",
+          1,
+          null,
+          0
+        ],
+        [
+          6,
+          "assessment_score",
+          "FLOAT",
+          1,
+          null,
+          0
+        ],
+        [
+          7,
+          "extracurricular_score",
+          "FLOAT",
+          1,
+          null,
+          0
+        ],
+        [
+          8,
+          "computed_at",
+          "DATETIME",
+          1,
+          null,
+          0
+        ],
+        [
+          9,
+          "nl_explanation",
+          "VARCHAR",
+          0,
+          null,
+          0
+        ]
+      ],
+      "foreign_keys": [
+        [
+          0,
+          0,
+          "student",
+          "student_id",
+          "student_id",
+          "NO ACTION",
+          "NO ACTION",
+          "NONE"
+        ]
+      ],
+      "indexes": [
+        [
+          0,
+          "ix_zindex_score_score_id",
+          0,
+          "c",
+          0
+        ],
+        [
+          1,
+          "sqlite_autoindex_zindex_score_1",
+          1,
+          "pk",
+          0
+        ]
+      ]
+    }
+  },
+  "indexes": {
+    "ix_admin_admin_id": {
+      "sql": "CREATE INDEX ix_admin_admin_id ON admin (admin_id)",
+      "info": [
+        [
+          0,
+          0,
+          "admin_id"
+        ]
+      ]
+    },
+    "ix_application_application_id": {
+      "sql": "CREATE INDEX ix_application_application_id ON application (application_id)",
+      "info": [
+        [
+          0,
+          0,
+          "application_id"
+        ]
+      ]
+    },
+    "ix_application_opportunity_id": {
+      "sql": "CREATE INDEX ix_application_opportunity_id ON application (opportunity_id)",
+      "info": [
+        [
+          0,
+          2,
+          "opportunity_id"
+        ]
+      ]
+    },
+    "ix_application_student_id": {
+      "sql": "CREATE INDEX ix_application_student_id ON application (student_id)",
+      "info": [
+        [
+          0,
+          1,
+          "student_id"
+        ]
+      ]
+    },
+    "ix_assessment_assessment_id": {
+      "sql": "CREATE INDEX ix_assessment_assessment_id ON assessment (assessment_id)",
+      "info": [
+        [
+          0,
+          0,
+          "assessment_id"
+        ]
+      ]
+    },
+    "ix_assessment_opportunity_id": {
+      "sql": "CREATE INDEX ix_assessment_opportunity_id ON assessment (opportunity_id)",
+      "info": [
+        [
+          0,
+          2,
+          "opportunity_id"
+        ]
+      ]
+    },
+    "ix_assessment_professor_id": {
+      "sql": "CREATE INDEX ix_assessment_professor_id ON assessment (professor_id)",
+      "info": [
+        [
+          0,
+          1,
+          "professor_id"
+        ]
+      ]
+    },
+    "ix_audit_log_log_id": {
+      "sql": "CREATE INDEX ix_audit_log_log_id ON audit_log (log_id)",
+      "info": [
+        [
+          0,
+          0,
+          "log_id"
+        ]
+      ]
+    },
+    "ix_document_document_id": {
+      "sql": "CREATE INDEX ix_document_document_id ON document (document_id)",
+      "info": [
+        [
+          0,
+          0,
+          "document_id"
+        ]
+      ]
+    },
+    "ix_notification_notif_id": {
+      "sql": "CREATE INDEX ix_notification_notif_id ON notification (notif_id)",
+      "info": [
+        [
+          0,
+          0,
+          "notif_id"
+        ]
+      ]
+    },
+    "ix_opportunity_opportunity_id": {
+      "sql": "CREATE INDEX ix_opportunity_opportunity_id ON opportunity (opportunity_id)",
+      "info": [
+        [
+          0,
+          0,
+          "opportunity_id"
+        ]
+      ]
+    },
+    "ix_opportunity_professor_id": {
+      "sql": "CREATE INDEX ix_opportunity_professor_id ON opportunity (professor_id)",
+      "info": [
+        [
+          0,
+          1,
+          "professor_id"
+        ]
+      ]
+    },
+    "ix_proctoring_log_log_id": {
+      "sql": "CREATE INDEX ix_proctoring_log_log_id ON proctoring_log (log_id)",
+      "info": [
+        [
+          0,
+          0,
+          "log_id"
+        ]
+      ]
+    },
+    "ix_professor_professor_id": {
+      "sql": "CREATE INDEX ix_professor_professor_id ON professor (professor_id)",
+      "info": [
+        [
+          0,
+          0,
+          "professor_id"
+        ]
+      ]
+    },
+    "ix_question_assessment_id": {
+      "sql": "CREATE INDEX ix_question_assessment_id ON question (assessment_id)",
+      "info": [
+        [
+          0,
+          1,
+          "assessment_id"
+        ]
+      ]
+    },
+    "ix_question_question_id": {
+      "sql": "CREATE INDEX ix_question_question_id ON question (question_id)",
+      "info": [
+        [
+          0,
+          0,
+          "question_id"
+        ]
+      ]
+    },
+    "ix_report_generated_by": {
+      "sql": "CREATE INDEX ix_report_generated_by ON report (generated_by)",
+      "info": [
+        [
+          0,
+          1,
+          "generated_by"
+        ]
+      ]
+    },
+    "ix_report_report_id": {
+      "sql": "CREATE INDEX ix_report_report_id ON report (report_id)",
+      "info": [
+        [
+          0,
+          0,
+          "report_id"
+        ]
+      ]
+    },
+    "ix_score_history_history_id": {
+      "sql": "CREATE INDEX ix_score_history_history_id ON score_history (history_id)",
+      "info": [
+        [
+          0,
+          0,
+          "history_id"
+        ]
+      ]
+    },
+    "ix_score_history_student_id": {
+      "sql": "CREATE INDEX ix_score_history_student_id ON score_history (student_id)",
+      "info": [
+        [
+          0,
+          1,
+          "student_id"
+        ]
+      ]
+    },
+    "ix_student_student_id": {
+      "sql": "CREATE INDEX ix_student_student_id ON student (student_id)",
+      "info": [
+        [
+          0,
+          0,
+          "student_id"
+        ]
+      ]
+    },
+    "ix_submission_assessment_id": {
+      "sql": "CREATE INDEX ix_submission_assessment_id ON submission (assessment_id)",
+      "info": [
+        [
+          0,
+          2,
+          "assessment_id"
+        ]
+      ]
+    },
+    "ix_submission_student_id": {
+      "sql": "CREATE INDEX ix_submission_student_id ON submission (student_id)",
+      "info": [
+        [
+          0,
+          1,
+          "student_id"
+        ]
+      ]
+    },
+    "ix_submission_submission_id": {
+      "sql": "CREATE INDEX ix_submission_submission_id ON submission (submission_id)",
+      "info": [
+        [
+          0,
+          0,
+          "submission_id"
+        ]
+      ]
+    },
+    "ix_super_admin_super_admin_id": {
+      "sql": "CREATE INDEX ix_super_admin_super_admin_id ON super_admin (super_admin_id)",
+      "info": [
+        [
+          0,
+          0,
+          "super_admin_id"
+        ]
+      ]
+    },
+    "ix_user_email": {
+      "sql": "CREATE UNIQUE INDEX ix_user_email ON user (email)",
+      "info": [
+        [
+          0,
+          1,
+          "email"
+        ]
+      ]
+    },
+    "ix_user_user_id": {
+      "sql": "CREATE INDEX ix_user_user_id ON user (user_id)",
+      "info": [
+        [
+          0,
+          6,
+          "user_id"
+        ]
+      ]
+    },
+    "ix_verification_verification_id": {
+      "sql": "CREATE INDEX ix_verification_verification_id ON verification (verification_id)",
+      "info": [
+        [
+          0,
+          0,
+          "verification_id"
+        ]
+      ]
+    },
+    "ix_weight_config_config_id": {
+      "sql": "CREATE INDEX ix_weight_config_config_id ON weight_config (config_id)",
+      "info": [
+        [
+          0,
+          0,
+          "config_id"
+        ]
+      ]
+    },
+    "ix_weight_config_created_by": {
+      "sql": "CREATE INDEX ix_weight_config_created_by ON weight_config (created_by)",
+      "info": [
+        [
+          0,
+          7,
+          "created_by"
+        ]
+      ]
+    },
+    "ix_weight_config_opportunity_id": {
+      "sql": "CREATE INDEX ix_weight_config_opportunity_id ON weight_config (opportunity_id)",
+      "info": [
+        [
+          0,
+          1,
+          "opportunity_id"
+        ]
+      ]
+    },
+    "ix_zindex_score_score_id": {
+      "sql": "CREATE INDEX ix_zindex_score_score_id ON zindex_score (score_id)",
+      "info": [
+        [
+          0,
+          0,
+          "score_id"
+        ]
+      ]
+    }
+  }
+}

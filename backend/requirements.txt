@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+passlib[bcrypt]
+python-jose[cryptography]
+email-validator
+alembic
+psycopg2-binary
+pydantic-settings
+python-multipart
